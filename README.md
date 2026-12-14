@@ -1,66 +1,33 @@
-# Application Letter Bangladesh — Easy CV BD | আবেদন পত্র বাংলাদেশ
+# Application Letter Bangladesh — চাকরির আবেদনপত্র ফরম্যাট
 
-**Job application letter format for Bangladesh — Bangla and English.** Write a correct দরখাস্ত / আবেদন পত্র for jobs, leave, school and office with Easy CV BD guides and tools, then download or print. Public demo and guide only; no source code, no copied site code.
+চাকরির আবেদন, ছুটির আবেদন কিংবা সাধারণ আবেদন — **আবেদনপত্র লেখার নিয়ম**, সঠিক কাঠামো ও নমুনা এক জায়গায় পেতে Easy CV BD-এর এই গাইড। শুধু পড়েই নয়, ফ্রি [Cover Letter Maker](https://easycvbd.com/tools/cover-letter-maker.php) দিয়ে বাংলা ও English-এ আবেদনপত্র তৈরি করে এক পৃষ্ঠার **PDF download**-ও করা যায়, লগইন ছাড়াই।
 
-**বাংলাদেশের জন্য চাকরির আবেদন পত্র ফরম্যাট — বাংলা ও ইংরেজি।** Easy CV BD গাইড ও টুল দিয়ে চাকরি, ছুটি, স্কুল ও অফিসের জন্য সঠিক দরখাস্ত / আবেদন পত্র লিখুন, তারপর ডাউনলোড বা প্রিন্ট করুন। শুধু পাবলিক ডেমো ও গাইড; কোনো সোর্স কোড বা কপি করা কোড নেই।
+👉 **[আবেদনপত্রের ফরম্যাট ও নমুনা দেখুন](https://easycvbd.com/application-letter)**
 
-## Live page / লাইভ পেজ
+## তিন ধরনের আবেদন এক টুলে
 
-👉 **Use it now / এখনই ব্যবহার করুন: https://easycvbd.com/application-letter**
+- **চাকরির আবেদন / Cover Letter** — সরকারি, ব্যাংক, NGO, গার্মেন্টস, শিক্ষকতা বা কর্পোরেট পদের জন্য বিষয়সহ আনুষ্ঠানিক আবেদন
+- **ছুটির আবেদন (Leave Application)** — অসুস্থতা, পারিবারিক প্রয়োজন বা ব্যক্তিগত কাজে কারণ, তারিখ ও দিনের সংখ্যাসহ
+- **সাধারণ আবেদন (General Application)** — প্রতিষ্ঠান বা কর্তৃপক্ষের কাছে যেকোনো আনুষ্ঠানিক অনুরোধ সঠিক কাঠামোতে
+- **ভাষার বিকল্প** — বাংলা (Formal), বাংলা (সাধারণ) ও English; ক্ষেত্র অনুযায়ী সরকারি, ব্যাংক, NGO ইত্যাদি
+- **স্বাক্ষরসহ A4 PDF** — এক পৃষ্ঠায় সাজানো, print ও online জমা দুটোর জন্যই উপযোগী
 
-Main website / মূল ওয়েবসাইট: https://easycvbd.com/
+## ভালো আবেদনপত্রের কাঠামো
 
-## Features (English)
+তারিখ ও প্রাপকের পদবি-প্রতিষ্ঠানের নাম দিয়ে শুরু করে এক লাইনে **বিষয়**, তারপর উপযুক্ত সম্বোধন (জনাব / মহোদয়), দুই-তিন অনুচ্ছেদে যোগ্যতা ও অনুরোধ, শেষে ‘বিনীত নিবেদক’ লিখে নাম, ঠিকানা, মোবাইল নম্বর ও স্বাক্ষর — এই ধারাবাহিকতাই একটি আবেদনকে পেশাদার করে তোলে। English cover letter-এ প্রথম অনুচ্ছেদেই পদ ও বিজ্ঞপ্তির সূত্র জানিয়ে, মাঝখানে দক্ষতা তুলে ধরে *Sincerely* দিয়ে শেষ করা হয়।
 
-- Correct application letter format: date, recipient, subject, body, closing
-- Bangla দরখাস্ত and English application letter guidance
-- Job application, leave application and general application types
-- Ready examples to follow
-- Pair with your CV and cover letter from Easy CV BD
-- Works on mobile and computer
+## যেসব ভুল এড়াবেন
 
-## ফিচারসমূহ (বাংলা)
+বিষয় না লেখা, প্রতিষ্ঠান বা পদের নামে ভুল, অপ্রয়োজনীয় তথ্যে আবেদন লম্বা করা, বানান ভুল রেখে পাঠানো এবং মোবাইল নম্বর না দেওয়া — এগুলোই সবচেয়ে সাধারণ ভুল। পাঠানোর আগে পুরোটা পড়ে যাচাই করুন এবং সঙ্গে হালনাগাদ CV যুক্ত করুন।
 
-- সঠিক আবেদন পত্র ফরম্যাট: তারিখ, প্রাপক, বিষয়, মূল অংশ, সমাপনী
-- বাংলা দরখাস্ত ও ইংরেজি অ্যাপ্লিকেশন লেটারের গাইডলাইন
-- চাকরির আবেদন, ছুটির আবেদন ও সাধারণ আবেদনের ধরন
-- অনুসরণ করার মতো তৈরি উদাহরণ
-- Easy CV BD-র সিভি ও কভার লেটারের সাথে মিলিয়ে ব্যবহার করুন
-- মোবাইল ও কম্পিউটারে চলে
+## সাধারণ প্রশ্ন
 
-## How to use / কীভাবে ব্যবহার করবেন
+**সরকারি চাকরির আবেদন বাংলায় লেখা যাবে?**
+হ্যাঁ, বাংলা (Formal) বিকল্প বেছে সরকারি ক্ষেত্র নির্ধারণ করলেই আনুষ্ঠানিক বাংলায় আবেদন তৈরি হবে।
 
-1. Open the application letter page above. / উপরের আবেদন পত্র পেজ খুলুন।
-2. Choose Bangla or English format. / বাংলা বা ইংরেজি ফরম্যাট বেছে নিন।
-3. Replace the example details with yours. / উদাহরণের তথ্য বদলে নিজের তথ্য বসান।
-4. Print or submit with your CV. / প্রিন্ট করে সিভির সাথে জমা দিন।
+**আবেদনের সঙ্গে CV লাগবে?**
+বেশিরভাগ ক্ষেত্রেই লাগে — [CV Maker](https://easycvbd.com/resume) দিয়ে CV বানিয়ে দুটো একসঙ্গে পাঠান।
 
-## Screenshot / স্ক্রিনশট
+---
 
-Screenshot placeholder: examples are on the live page above. No screenshot file or source code is included here.
-
-স্ক্রিনশট প্লেসহোল্ডার: উদাহরণ উপরের লাইভ পেজে আছে। এখানে কোনো স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
-
-## Keywords / কিওয়ার্ড
-
-application letter bangladesh, job application letter format, application letter bangla, leave application format, আবেদন পত্র বাংলাদেশ, দরখাস্ত লেখার নিয়ম, চাকরির আবেদন পত্র, ছুটির আবেদন পত্র, easycvbd, easy cv bd
-
-## FAQ (English)
-
-**What must an application letter include?** Date, recipient name/designation, subject line, polite body, your name, signature and contact.
-
-**Bangla or English?** Use Bangla for most local/government offices, English for corporate jobs.
-
-**Can I use it for leave application?** Yes, the same format structure applies.
-
-**Source code in this repo?** No, demo/SEO guide only.
-
-## সাধারণ প্রশ্ন (বাংলা)
-
-**আবেদন পত্রে কী কী থাকতে হবে?** তারিখ, প্রাপকের নাম/পদবি, বিষয়, ভদ্র ভাষায় মূল অংশ, আপনার নাম, স্বাক্ষর ও যোগাযোগ।
-
-**বাংলা নাকি ইংরেজি?** বেশিরভাগ স্থানীয়/সরকারি অফিসে বাংলা, কর্পোরেট চাকরিতে ইংরেজি ব্যবহার করুন।
-
-**ছুটির আবেদনে ব্যবহার করা যাবে কি?** হ্যাঁ, একই ফরম্যাট কাঠামো প্রযোজ্য।
-
-**এই রিপোতে সোর্স কোড আছে কি?** না, শুধু ডেমো/SEO গাইড।
+*Easy CV BD — CV, আবেদনপত্র ও career tools: [easycvbd.com](https://easycvbd.com/)*
